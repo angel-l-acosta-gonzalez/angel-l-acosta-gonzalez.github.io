@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Angel L. Acosta-González · Time-series forecasting, data analysis & AI chatbots</title>
+<meta name="description" content="Railway telecom engineer and MSc student in Intelligent Systems (Universidad de Salamanca). Time-series forecasting, data analysis &amp; visualization, AI chatbots.">
+<link rel="canonical" href="https://angel-l-acosta-gonzalez.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Angel L. Acosta-González",
+    "alternateName": "Angel Luis Acosta González",
+    "jobTitle": "Railway telecom engineer; MSc student in Intelligent Systems",
+    "affiliation": {"@type": "CollegeOrUniversity", "name": "Universidad de Salamanca"},
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Russian University of Transport"},
+    "knowsAbout": ["Time-series forecasting", "Anomaly detection", "Machine learning", "Data analysis", "Data visualization", "Network analysis", "AI chatbots", "n8n", "Elasticsearch", "DWDM optical networks", "Railway telecommunications"],
+    "url": "https://angel-l-acosta-gonzalez.github.io/",
+    "sameAs": ["https://github.com/angel-l-acosta-gonzalez", "https://www.linkedin.com/in/angel-luis-acosta-gonz%C3%A1lez-b173b7201"]
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Literata:opsz,wght@7..72,400;7..72,600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:oklch(0.985 0.003 265);
+  --ink:oklch(0.2 0.03 265);
+  --ink-soft:oklch(0.4 0.03 265);
+  --line:oklch(0.88 0.01 265);
+  --cobalt:oklch(0.42 0.19 265);
+  --cobalt-ink:oklch(0.98 0.01 265);
+  --cobalt-soft:oklch(0.88 0.06 265);
+  --accent:var(--cobalt);
+  --signal:oklch(0.86 0.17 95);
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Literata",Georgia,serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --gutter:max(16px,env(safe-area-inset-left));
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg:oklch(0.17 0.025 265);--ink:oklch(0.95 0.01 265);--ink-soft:oklch(0.78 0.02 265);--line:oklch(0.32 0.03 265);
+    --cobalt:oklch(0.3 0.15 265);--accent:oklch(0.8 0.12 265);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);text-wrap:pretty}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding-inline:var(--gutter)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.05}
+
+/* hero: the page is a fibre link; the signal degrades as it travels */
+.hero{position:relative;background:var(--cobalt);color:var(--cobalt-ink);overflow:hidden;isolation:isolate}
+.wave{position:relative;height:clamp(5rem,14vw,8rem)}
+.wave canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{min-height:min(92svh,46rem);display:grid;align-content:space-between;gap:3.5rem;padding-block:1.5rem 3rem}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;font:500 .9rem var(--display);justify-content:space-between;align-items:center}
+nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;padding:.5rem 0;display:inline-block}
+nav a:hover{text-decoration:underline}
+.hero-main{display:grid;gap:2rem;grid-template-columns:minmax(0,1fr) auto;align-items:end}
+.hero h1{font-weight:800;font-size:clamp(2.1rem,9vw,6rem);letter-spacing:-.03em;overflow-wrap:anywhere}
+@media (max-width:40rem){.hero-main{grid-template-columns:minmax(0,1fr)}}
+.hero h1 span{display:block}
+.lede{font-size:clamp(1.1rem,2.4vw,1.35rem);margin:1.5rem 0 0;color:var(--cobalt-soft)}
+.lede strong{color:var(--cobalt-ink);font-weight:600}
+.photo{width:clamp(7.5rem,18vw,12rem);aspect-ratio:4/5;border-radius:.25rem;background:var(--cobalt-ink);color:var(--cobalt);display:grid;place-items:center;font:800 3.5rem var(--display);letter-spacing:-.04em;margin:0}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:.25rem;display:block}
+.links{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.75rem;padding:0;list-style:none}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem 1rem;border:1.5px solid var(--cobalt-soft);border-radius:999px;text-decoration:none;font:500 .95rem var(--display)}
+.links a:hover{background:var(--cobalt-ink);color:var(--cobalt)}
+.links a.primary{background:var(--signal);border-color:var(--signal);color:oklch(0.2 0.05 95)}
+.scale{position:absolute;left:0;right:0;bottom:-1.4rem;display:flex;justify-content:space-between;font:500 .72rem var(--mono);color:var(--cobalt-soft)}
+
+section{padding-block:clamp(3.5rem,9vw,7rem)}
+section+section{border-top:1px solid var(--line)}
+h2{font-weight:800;font-size:clamp(1.9rem,5vw,3.2rem);letter-spacing:-.02em}
+.intro{margin:1rem 0 0;color:var(--ink-soft)}
+
+/* focus areas: an asymmetric ledger, not a card grid */
+.focus{margin-top:2.5rem;display:grid;gap:0}
+.focus article{display:grid;gap:.5rem 2.5rem;grid-template-columns:minmax(0,1fr);padding-block:1.75rem;border-top:1px solid var(--line)}
+.focus article:last-child{border-bottom:1px solid var(--line)}
+.focus h3{font-weight:800;font-size:clamp(1.4rem,3vw,2rem)}
+.focus p{margin:0;color:var(--ink-soft)}
+.tools{font:500 .78rem/1.6 var(--mono);color:var(--accent)}
+@media (min-width:52rem){.focus article{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.focus .tools{grid-column:2}}
+
+/* featured project */
+.feature{margin-top:2.5rem;display:grid;gap:2rem}
+.feature figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:.25rem;padding:.75rem}
+.feature figure img{display:block;width:100%;height:auto}
+.feature figcaption{font-size:.85rem;color:var(--ink-soft);margin-top:.5rem}
+.feature h3{font-size:clamp(1.5rem,3.4vw,2.2rem);font-weight:800}
+.feature p{margin:.9rem 0 0}
+.result{margin:1.25rem 0 0;padding:1rem 1.25rem;background:color-mix(in oklab,var(--cobalt) 8%,var(--bg));border-radius:.25rem;font-size:.98rem}
+.result b{font-family:var(--display);font-weight:800}
+.repo{display:inline-block;margin-top:1.25rem;font:500 .95rem var(--display);min-height:44px;padding-block:.65rem}
+@media (min-width:60rem){.feature:has(figure){grid-template-columns:minmax(0,7fr) minmax(0,6fr);align-items:start}}
+
+
+/* about + español */
+.about{display:grid;gap:3rem}
+.about p{margin:1rem 0 0}
+.es{padding:1.5rem;border:1px solid var(--line);border-radius:.25rem}
+.es h3{font-size:1.4rem;font-weight:800}
+.es p{margin:.75rem 0 0;font-size:1rem}
+.facts{margin:1.5rem 0 0;padding:0;list-style:none;display:grid;gap:.4rem;font-size:.98rem}
+.facts li{padding-left:1.1rem;position:relative}
+.facts li::before{content:"";position:absolute;left:0;top:.7em;width:.5rem;height:2px;background:var(--accent)}
+@media (min-width:60rem){.about{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:start}}
+
+footer{padding-block:2.5rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--ink-soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
+.contact a{font:800 clamp(1.4rem,4vw,2.4rem) var(--display);letter-spacing:-.01em;overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <span>Angel L. Acosta-González</span>
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">What I can do</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#resumen">En español</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="wave" aria-hidden="true"><canvas id="signal"></canvas><div class="scale"><span>0 km</span><span>108.9 km</span></div></div>
+
+    <div class="hero-main">
+      <div>
+        <h1><span>Angel L.</span><span>Acosta-González</span></h1>
+        <p class="lede"><strong>Railway telecom engineer and MSc student in Intelligent Systems at the Universidad de Salamanca.</strong> I work on time-series forecasting, data analysis and visualization, and build AI chatbots and websites.</p>
+        <ul class="links">
+          <li><a class="primary" href="#work">See the work</a></li>
+          <li><a href="https://github.com/angel-l-acosta-gonzalez">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/angel-luis-acosta-gonz%C3%A1lez-b173b7201">LinkedIn</a></li>
+        </ul>
+      </div>
+      <figure class="photo" aria-label="Portrait placeholder">
+        <span aria-hidden="true">AA</span>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="intro">Work that has been defended or published. Each study is added once it is, with its code and data.</p>
+
+    <article class="feature">
+      <div>
+        <h3>A primary optical network for a railway line</h3>
+        <p>Undergraduate thesis, defended in 2026 with the grade <b>excellent</b>. Design of the primary communications network for the Moscow-Kazanskaya – Ryazan railway section: a multiservice optical network with DWDM and IP/MPLS-TP, its optical power budget, and quality of service and quality of transmission.</p>
+        <p style="color:var(--ink-soft);font-size:.95rem">DWDM · IP/MPLS-TP · optical link budget · QoS / QoT</p>
+      </div>
+    </article>
+
+      </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>What I can do</h2>
+    <div class="focus">
+      <article>
+        <h3>Time-series forecasting</h3>
+        <p>Predictive models for time series, from classical baselines to neural networks, with temporal validation. Diploma in Predictive Analytics (254 h, Russian University of Transport).</p>
+        <p class="tools">Python · neural networks · LSTM · Neural Designer</p>
+      </article>
+      <article>
+        <h3>Anomaly detection</h3>
+        <p>Detecting anomalies in building energy consumption, and how detectors behave when the data drift over time.</p>
+        <p class="tools">energy data · data drift · Python</p>
+      </article>
+      <article>
+        <h3>Data analysis and machine learning</h3>
+        <p>Classification and regression on tabular data, imbalanced classes, feature selection and statistical comparison of models.</p>
+        <p class="tools">Python · scikit-learn · XGBoost · Weka</p>
+      </article>
+      <article>
+        <h3>Data visualization</h3>
+        <p>Interactive dashboards built from open data.</p>
+        <p class="tools">Altair · Vega-Lite</p>
+      </article>
+      <article>
+        <h3>Network analysis</h3>
+        <p>Citation and co-authorship networks built from bibliographic data.</p>
+        <p class="tools">OpenAlex · NetworkX</p>
+      </article>
+      <article>
+        <h3>AI chatbots and automation</h3>
+        <p>A Telegram bot that answers questions about a textbook with retrieval-augmented generation, built for learners of Spanish.</p>
+        <p class="tools">n8n · RAG · Telegram</p>
+      </article>
+      <article>
+        <h3>Search</h3>
+        <p>Full-text search in Spanish with a language-aware analyzer and BM25 ranking.</p>
+        <p class="tools">Elasticsearch</p>
+      </article>
+      <article>
+        <h3>Control and simulation</h3>
+        <p>PID tuning and neural predictive control of a chemical reactor.</p>
+        <p class="tools">MATLAB · Simulink · Loop-Pro</p>
+      </article>
+      <article>
+        <h3>Web</h3>
+        <p>Static websites, including this one, and interactive grammar exercises with instant feedback for learners of Spanish.</p>
+        <p class="tools">HTML · CSS · JavaScript</p>
+      </article>
+      <article>
+        <h3>Optical and railway communications</h3>
+        <p>Link budgets, DWDM and IP/MPLS-TP network design, from an undergraduate thesis on a railway optical network.</p>
+        <p class="tools">DWDM · EDFA · BER · link budget</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About</h2>
+      <p>I trained in Moscow as a railway engineer specialised in telecommunications: a five-year specialist degree (300 ECTS, cum laude) at the Russian University of Transport, 2021–2026. My final-year thesis designed a DWDM optical network along a railway line, and my internships were in the communications directorate of the Moscow railway.</p>
+      <p>Since September 2026 I study the MSc in Intelligent Systems at the Universidad de Salamanca (USAL), where my thesis deals with anomaly detection in building energy data.</p>
+      <ul class="facts">
+        <li>MSc Intelligent Systems, Universidad de Salamanca (2026–27)</li>
+        <li>Railway Engineer, specialisation in railway telecommunication systems and networks, cum laude (2021–2026)</li>
+        <li>Diploma in Predictive Analytics, 254 h (2023–2024)</li>
+        <li>Spanish (native), English (C2 reading and listening, EF SET), Russian (C1)</li>
+        <li>Open to research collaborations and freelance projects</li>
+      </ul>
+    </div>
+    <aside class="es" id="resumen" lang="es">
+      <h3>Resumen en español</h3>
+      <p>Soy ingeniero ferroviario, especializado en sistemas y redes de telecomunicaciones del transporte ferroviario (Universidad Rusa de Transporte, Moscú), y estudio el Máster en Sistemas Inteligentes en la Universidad de Salamanca. Trabajo en predicción de series temporales, detección de anomalías, análisis y visualización de datos, y construyo chatbots con IA y webs. Estoy abierto a colaboraciones de investigación y a proyectos por encargo.</p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <p style="margin:0 0 .5rem">Write to me</p>
+      <a href="mailto:idu092699@usal.es">idu092699@usal.es</a>
+    </div>
+    <p style="margin:0;align-self:end">© 2026 Angel L. Acosta-González</p>
+  </div>
+</footer>
+
+<script>
+/* Hero signal: a pulse train leaves the transmitter and loses amplitude and
+   gains noise along the link. Static when the visitor prefers reduced motion. */
+(function(){
+  var c=document.getElementById('signal'),x=c.getContext('2d');
+  var still=matchMedia('(prefers-reduced-motion: reduce)');
+  var w,h,dpr,t=0,raf;
+  function size(){dpr=Math.min(devicePixelRatio||1,2);w=c.clientWidth;h=c.clientHeight;c.width=w*dpr;c.height=h*dpr;x.setTransform(dpr,0,0,dpr,0,0)}
+  function bit(i){var s=Math.sin(i*12.9898)*43758.5453;return s-Math.floor(s)>.5?1:0}
+  function noise(i,k){var s=Math.sin(i*78.233+k*3.1)*43758.5453;return s-Math.floor(s)-.5}
+  function draw(){
+    x.clearRect(0,0,w,h);
+    var mid=h*.5,amp=h*.16,step=26,shift=t*.6;
+    x.lineWidth=2;x.lineJoin='round';x.strokeStyle='rgba(235,240,255,.55)';
+    x.beginPath();
+    for(var px=0;px<=w;px+=2){
+      var d=px/w, a=amp*(1-.55*d), n=h*.05*d*d*3;
+      var i=Math.floor((px+shift)/step), f=((px+shift)/step)-i;
+      var edge=1/(1+Math.exp(-(f-.5)*(10-6*d)));            /* edges blur with distance */
+      var y=mid-(bit(i)*(1-edge)+bit(i+1)*edge-.5)*2*a+noise(px+shift*.2,Math.floor(shift/6))*n;
+      px?x.lineTo(px,y):x.moveTo(px,y);
+    }
+    x.stroke();
+    t+=1;
+  }
+  function loop(){draw();raf=requestAnimationFrame(loop)}
+  function start(){cancelAnimationFrame(raf);size();still.matches?draw():loop()}
+  var lastW=0;addEventListener('resize',function(){if(c.clientWidth!==lastW){lastW=c.clientWidth;start()}});(still.addEventListener?still.addEventListener('change',start):still.addListener(start));
+  document.addEventListener('visibilitychange',function(){document.hidden?cancelAnimationFrame(raf):start()});
+  start();
+})();
+</script>
+</body>
+</html>
